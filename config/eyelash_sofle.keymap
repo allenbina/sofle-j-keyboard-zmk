@@ -121,7 +121,7 @@
 
         layer_3 {
             bindings = <
-&trans  &rgb_ug RGB_EFS 0                &rgb_ug RGB_EFS 1                  &rgb_ug RGB_EFS 2                  &rgb_ug RGB_EFS 3                  &trans                         &trans  &trans           &bl BL_TOG       &bl BL_INC       &bl BL_DEC       &bl BL_CYCLE     &trans
+&trans  &rgb_ug RGB_EFS_CMD 0            &rgb_ug RGB_EFS_CMD 1              &rgb_ug RGB_EFS_CMD 2              &rgb_ug RGB_EFS_CMD 3              &trans                         &trans  &trans           &bl BL_TOG       &bl BL_INC       &bl BL_DEC       &bl BL_CYCLE     &trans
 &trans  &rgb_ug RGB_COLOR_HSB(0,100,50)  &rgb_ug RGB_COLOR_HSB(120,100,50)  &rgb_ug RGB_COLOR_HSB(240,100,50)  &rgb_ug RGB_COLOR_HSB(280,100,50)  &rgb_ug RGB_COLOR_HSB(0,0,50)  &trans  &rgb_ug RGB_TOG  &rgb_ug RGB_BRI  &rgb_ug RGB_HUI  &rgb_ug RGB_SAI  &rgb_ug RGB_SPI  &trans
 &trans  &trans                           &trans                             &trans                             &trans                             &trans                         &trans  &trans           &rgb_ug RGB_BRD  &rgb_ug RGB_HUD  &rgb_ug RGB_SAD  &rgb_ug RGB_SPD  &trans
 &trans  &trans                           &trans                             &trans                             &trans                             &trans                         &trans  &rgb_ug RGB_EFR  &rgb_ug RGB_EFF  &trans           &trans           &trans           &trans
