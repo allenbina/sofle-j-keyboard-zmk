@@ -197,10 +197,10 @@ layers:
   - {t: '$$mdi:transfer$$', type: trans}
   LED:
   - {t: '$$mdi:transfer$$', type: trans}
-  - RGB EFS 0
-  - RGB EFS 1
-  - RGB EFS 2
-  - RGB EFS 3
+  - RGB EFS CMD 0
+  - RGB EFS CMD 1
+  - RGB EFS CMD 2
+  - RGB EFS CMD 3
   - {t: '$$mdi:transfer$$', type: trans}
   - {t: '$$mdi:transfer$$', type: trans}
   - {t: '$$mdi:transfer$$', type: trans}
